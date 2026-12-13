@@ -52,7 +52,7 @@ export function SkillsSection() {
   return (
     <section
       id="skills"
-      className="border-y border-slate-200/80 bg-slate-50/70 py-16 sm:py-20 dark:border-slate-800/80 dark:bg-slate-900/30"
+      className="border-y border-slate-200/80 bg-slate-50/70 py-10 sm:py-14 dark:border-slate-800/80 dark:bg-slate-900/30"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal>
@@ -147,22 +147,22 @@ export function SkillsSection() {
             </button>
           </div>
         ) : (
-          <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
             {visibleCategories.map((category, idx) => {
               const Icon = iconMap[category.icon];
               return (
-                <Reveal key={category.id} delayMs={idx * 50}>
-                  <div className="group h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-emerald-500/40 hover:shadow-lg hover:shadow-emerald-500/5 dark:border-slate-800 dark:bg-slate-900/70">
-                    <div className="flex items-start justify-between gap-3">
-                      <div className="flex items-start gap-3.5">
-                        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-500/10 text-sky-600 transition-colors group-hover:bg-emerald-500 group-hover:text-white dark:text-sky-400">
-                          <Icon className="h-5 w-5" />
+                <Reveal key={category.id} delayMs={idx * 40}>
+                  <div className="group h-full rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:shadow-lg hover:shadow-emerald-500/5 dark:border-slate-800 dark:bg-slate-900/70">
+                    <div className="flex items-start justify-between gap-2.5">
+                      <div className="flex items-start gap-3">
+                        <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-sky-500/10 text-sky-600 transition-colors group-hover:bg-emerald-500 group-hover:text-white dark:text-sky-400">
+                          <Icon className="h-4 w-4" />
                         </div>
                         <div>
-                          <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                          <h3 className="text-sm font-bold text-slate-900 sm:text-base dark:text-white">
                             {category.title}
                           </h3>
-                          <p className="text-xs text-slate-500 dark:text-slate-400">
+                          <p className="text-[11px] text-slate-500 dark:text-slate-400">
                             {category.subtitle}
                           </p>
                         </div>
@@ -172,11 +172,11 @@ export function SkillsSection() {
                       </span>
                     </div>
 
-                    <div className="mt-5 flex flex-wrap gap-2">
+                    <div className="mt-3.5 flex flex-wrap gap-1.5">
                       {category.skills.map((skill) => (
                         <span
                           key={skill}
-                          className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 font-mono text-xs font-medium text-slate-700 transition-colors hover:border-emerald-500/50 hover:bg-emerald-500/5 hover:text-emerald-700 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-emerald-500/50 dark:hover:text-emerald-300"
+                          className="rounded-lg border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[11px] font-medium text-slate-700 transition-colors hover:border-emerald-500/50 hover:bg-emerald-500/5 hover:text-emerald-700 dark:border-slate-700/80 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-emerald-500/50 dark:hover:text-emerald-300"
                         >
                           {skill}
                         </span>

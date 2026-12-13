@@ -52,7 +52,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-slate-900 transition-colors dark:bg-slate-950 dark:text-slate-100">
+    <div className="min-h-screen overflow-x-clip bg-white text-slate-900 transition-colors dark:bg-slate-950 dark:text-slate-100">
       <ScrollProgress />
       <Navbar
         isDark={isDark}

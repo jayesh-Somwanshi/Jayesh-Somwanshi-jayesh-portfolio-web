@@ -41,7 +41,7 @@ export function Hero({ onOpenRag, onNotify }: HeroProps) {
   return (
     <section
       id="top"
-      className="relative overflow-hidden border-b border-slate-200/80 bg-grid-pattern pt-14 pb-16 sm:pt-20 sm:pb-24 dark:border-slate-800/80"
+      className="relative overflow-hidden border-b border-slate-200/80 bg-grid-pattern pt-8 pb-10 sm:pt-12 sm:pb-14 dark:border-slate-800/80"
     >
       {/* Ambient Radial Glow */}
       <div
@@ -56,7 +56,7 @@ export function Hero({ onOpenRag, onNotify }: HeroProps) {
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Content */}
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
@@ -88,10 +88,10 @@ export function Hero({ onOpenRag, onNotify }: HeroProps) {
             </p>
 
             {/* Primary CTAs */}
-            <div className="mt-8 flex flex-wrap items-center gap-3">
+            <div className="mt-6 flex flex-wrap items-center gap-2.5">
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-emerald-600/20 transition-all hover:-translate-y-0.5 hover:bg-emerald-500"
+                className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-xs font-semibold text-white shadow-lg shadow-emerald-600/20 transition-all hover:-translate-y-0.5 hover:bg-emerald-500 sm:px-5 sm:py-3 sm:text-sm"
               >
                 Get In Touch
                 <ArrowRight className="h-4 w-4" />
@@ -100,26 +100,26 @@ export function Hero({ onOpenRag, onNotify }: HeroProps) {
               <a
                 href={personal.resumePdfUrl}
                 download={personal.resumeFileName}
-                className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-3 text-sm font-semibold text-emerald-700 transition-all hover:-translate-y-0.5 hover:bg-emerald-500/20 dark:text-emerald-300"
+                className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-3.5 py-2.5 text-xs font-semibold text-emerald-700 transition-all hover:-translate-y-0.5 hover:bg-emerald-500/20 sm:px-4 sm:py-3 sm:text-sm dark:text-emerald-300"
               >
                 <FileText className="h-4 w-4" />
-                Download Resume (PDF)
+                Resume (PDF)
               </a>
 
               <button
                 type="button"
                 onClick={onOpenRag}
-                className="inline-flex items-center gap-2 rounded-xl border border-sky-500/40 bg-sky-500/10 px-4 py-3 text-sm font-semibold text-sky-700 transition-all hover:-translate-y-0.5 hover:bg-sky-500/20 dark:text-sky-300"
+                className="inline-flex items-center gap-2 rounded-xl border border-sky-500/40 bg-sky-500/10 px-3.5 py-2.5 text-xs font-semibold text-sky-700 transition-all hover:-translate-y-0.5 hover:bg-sky-500/20 sm:px-4 sm:py-3 sm:text-sm dark:text-sky-300"
               >
                 <Sparkles className="h-4 w-4" />
-                Ask Resume AI (RAG)
+                Ask Resume AI
               </button>
 
               <a
                 href={personal.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-semibold text-slate-800 transition-all hover:border-sky-500/60 hover:text-sky-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-sky-500/60 dark:hover:text-sky-400"
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-xs font-semibold text-slate-800 transition-all hover:border-sky-500/60 hover:text-sky-600 sm:px-4 sm:py-3 sm:text-sm dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:border-sky-500/60 dark:hover:text-sky-400"
               >
                 <Linkedin className="h-4 w-4 text-sky-500" />
                 LinkedIn
@@ -127,18 +127,18 @@ export function Hero({ onOpenRag, onNotify }: HeroProps) {
             </div>
 
             {/* Direct Contact Quick Strip */}
-            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2.5 text-sm text-slate-600 dark:text-slate-400">
+            <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-slate-600 sm:text-sm dark:text-slate-400">
               <button
                 type="button"
                 onClick={() => handleCopy(personal.email, 'email')}
-                className="inline-flex items-center gap-1.5 rounded-lg px-2 py-1 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:hover:bg-slate-800/80 dark:hover:text-white"
+                className="inline-flex max-w-full min-w-0 items-center gap-1.5 rounded-lg px-2 py-1 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:hover:bg-slate-800/80 dark:hover:text-white"
               >
-                <Mail className="h-4 w-4 text-emerald-500" />
-                <span className="font-mono text-xs sm:text-sm">{personal.email}</span>
+                <Mail className="h-4 w-4 shrink-0 text-emerald-500" />
+                <span className="truncate font-mono text-xs sm:text-sm">{personal.email}</span>
                 {copiedField === 'email' ? (
-                  <Check className="h-3.5 w-3.5 text-emerald-500" />
+                  <Check className="h-3.5 w-3.5 shrink-0 text-emerald-500" />
                 ) : (
-                  <Copy className="h-3.5 w-3.5 opacity-60" />
+                  <Copy className="h-3.5 w-3.5 shrink-0 opacity-60" />
                 )}
               </button>
 
@@ -164,8 +164,8 @@ export function Hero({ onOpenRag, onNotify }: HeroProps) {
           </div>
 
           {/* Right Executive Portrait Card */}
-          <div className="lg:col-span-5">
-            <div className="relative mx-auto max-w-sm lg:max-w-none">
+          <div className="min-w-0 lg:col-span-5">
+            <div className="relative mx-auto max-w-[270px] sm:max-w-xs lg:max-w-sm">
               {/* Decorative Gradient Frame */}
               <div
                 aria-hidden="true"
@@ -213,19 +213,19 @@ export function Hero({ onOpenRag, onNotify }: HeroProps) {
         </div>
 
         {/* Metrics Bar */}
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           {metrics.map((metric) => (
             <div
               key={metric.label}
-              className="group rounded-2xl border border-slate-200/90 bg-white/90 p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-emerald-500/40 hover:shadow-lg hover:shadow-emerald-500/5 dark:border-slate-800 dark:bg-slate-900/70"
+              className="group rounded-2xl border border-slate-200/90 bg-white/90 p-3.5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-emerald-500/40 hover:shadow-lg hover:shadow-emerald-500/5 sm:p-4 dark:border-slate-800 dark:bg-slate-900/70"
             >
-              <p className="font-mono text-xs font-medium uppercase tracking-wider text-slate-500 transition-colors group-hover:text-emerald-600 dark:text-slate-400 dark:group-hover:text-emerald-400">
+              <p className="font-mono text-[10px] font-medium uppercase tracking-wider text-slate-500 transition-colors group-hover:text-emerald-600 sm:text-xs dark:text-slate-400 dark:group-hover:text-emerald-400">
                 {metric.label}
               </p>
-              <p className="mt-1.5 text-2xl font-bold text-slate-900 dark:text-white">
+              <p className="mt-1 text-lg font-bold text-slate-900 sm:text-2xl dark:text-white">
                 {metric.value}
               </p>
-              <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
+              <p className="mt-0.5 text-[11px] text-slate-600 sm:text-xs dark:text-slate-400">
                 {metric.detail}
               </p>
             </div>

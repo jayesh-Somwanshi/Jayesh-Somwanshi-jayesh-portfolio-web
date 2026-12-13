@@ -6,23 +6,23 @@ const pillarIcons = [ShieldCheck, Sparkles, Database];
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-16 sm:py-20">
+    <section id="about" className="py-10 sm:py-14">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <div className="grid items-center gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-7">
+          <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-10">
+          <div className="min-w-0 lg:col-span-7">
             <p className="font-mono text-xs font-semibold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">
               01 // Professional Summary
             </p>
-            <h2 className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
+            <h2 className="mt-1.5 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl dark:text-white">
               Backend Systems Built for Scale, Security &amp; Intelligence
             </h2>
-            <p className="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg dark:text-slate-300">
+            <p className="mt-3 text-sm leading-relaxed text-slate-600 sm:text-base dark:text-slate-300">
               {portfolioData.personal.summary}
             </p>
           </div>
 
-          <div className="lg:col-span-5">
+          <div className="min-w-0 lg:col-span-5">
             <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-xl shadow-slate-900/10 dark:border-slate-800 dark:bg-slate-900/95">
               <div className="flex items-center justify-between border-b border-slate-800 bg-slate-950/90 px-4 py-2.5">
                 <div className="flex items-center gap-1.5">
@@ -39,7 +39,7 @@ export function AboutSection() {
                 </span>
               </div>
 
-              <div className="p-4 font-mono text-xs leading-6 text-slate-300">
+              <div className="overflow-x-auto p-4 font-mono text-xs leading-6 text-slate-300">
                 <div>
                   <span className="text-slate-500">{'{'}</span>
                 </div>
@@ -76,19 +76,21 @@ export function AboutSection() {
           </div>
         </Reveal>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
+        <div className="mt-6 grid gap-4 md:grid-cols-3">
           {portfolioData.pillars.map((pillar, index) => {
             const Icon = pillarIcons[index] ?? ShieldCheck;
             return (
-              <Reveal key={pillar.title} delayMs={index * 70}>
-                <div className="group h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-emerald-500/40 hover:shadow-lg hover:shadow-emerald-500/5 dark:border-slate-800 dark:bg-slate-900/60">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 transition-colors group-hover:bg-emerald-500 group-hover:text-white dark:text-emerald-400">
-                    <Icon className="h-5 w-5" />
+              <Reveal key={pillar.title} delayMs={index * 60}>
+                <div className="group h-full rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500/40 hover:shadow-lg hover:shadow-emerald-500/5 sm:p-5 dark:border-slate-800 dark:bg-slate-900/60">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 transition-colors group-hover:bg-emerald-500 group-hover:text-white dark:text-emerald-400">
+                      <Icon className="h-4 w-4" />
+                    </div>
+                    <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                      {pillar.title}
+                    </h3>
                   </div>
-                  <h3 className="mt-4 text-lg font-bold text-slate-900 dark:text-white">
-                    {pillar.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                  <p className="mt-2.5 text-xs leading-relaxed text-slate-600 sm:text-sm dark:text-slate-400">
                     {pillar.description}
                   </p>
                 </div>

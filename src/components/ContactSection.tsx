@@ -171,34 +171,34 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
   return (
     <section
       id="contact"
-      className="border-t border-slate-200/80 bg-slate-50/80 py-16 sm:py-24 dark:border-slate-800/80 dark:bg-slate-900/40"
+      className="border-t border-slate-200/80 bg-slate-50/80 py-10 sm:py-14 dark:border-slate-800/80 dark:bg-slate-900/40"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <p className="font-mono text-xs font-semibold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">
             06 // Contact &amp; Hire Me
           </p>
-          <h2 className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
+          <h2 className="mt-1.5 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl dark:text-white">
             Let&apos;s Build Scalable Systems Together
           </h2>
-          <p className="mt-3 text-base text-slate-600 dark:text-slate-300">
+          <p className="mt-2 text-sm text-slate-600 sm:text-base dark:text-slate-300">
             Looking for a dedicated Java, Spring Boot, Microservices, or AI-integration engineer?
             Reach out directly via message, email, phone, WhatsApp, or LinkedIn.
           </p>
         </div>
 
-        <div className="mt-12 grid gap-8 lg:grid-cols-12">
+        <div className="mt-7 grid gap-6 lg:grid-cols-12">
           {/* Left: Direct Contact Channels */}
-          <div className="space-y-4 lg:col-span-5">
+          <div className="min-w-0 space-y-4 lg:col-span-5">
             {/* Compact Profile Strip */}
-            <div className="flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900/80">
+            <div className="flex items-center gap-3.5 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:gap-4 dark:border-slate-800 dark:bg-slate-900/80">
               <img
                 src={profilePhoto}
                 alt={personal.name}
-                className="h-14 w-14 shrink-0 rounded-full border-2 border-emerald-500/60 object-cover object-top"
+                className="h-12 w-12 shrink-0 rounded-full border-2 border-emerald-500/60 object-cover object-top sm:h-14 sm:w-14"
               />
-              <div>
-                <p className="text-base font-bold text-slate-900 dark:text-white">
+              <div className="min-w-0">
+                <p className="truncate text-base font-bold text-slate-900 dark:text-white">
                   {personal.name}
                 </p>
                 <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400">
@@ -211,19 +211,19 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
             </div>
 
             {/* Email Card */}
-            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/80">
-              <div className="flex items-start justify-between gap-3">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
+            <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900/80">
+              <div className="flex items-start justify-between gap-2 sm:gap-3">
+                <div className="flex min-w-0 flex-1 items-center gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
                     <Mail className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0 flex-1">
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       Email
                     </p>
                     <a
                       href={`mailto:${personal.email}`}
-                      className="font-mono text-sm font-semibold text-slate-900 hover:text-emerald-600 dark:text-white dark:hover:text-emerald-400"
+                      className="block break-all font-mono text-xs font-semibold text-slate-900 hover:text-emerald-600 sm:text-sm dark:text-white dark:hover:text-emerald-400"
                     >
                       {personal.email}
                     </a>
@@ -232,7 +232,7 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
                 <button
                   type="button"
                   onClick={() => handleCopy(personal.email, 'email')}
-                  className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+                  className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
                 >
                   {copiedKey === 'email' ? (
                     <>
@@ -250,19 +250,19 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
             </div>
 
             {/* Phone & WhatsApp Card */}
-            <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900/80">
-              <div className="flex items-start justify-between gap-3">
-                <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400">
+            <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5 dark:border-slate-800 dark:bg-slate-900/80">
+              <div className="flex items-start justify-between gap-2 sm:gap-3">
+                <div className="flex min-w-0 flex-1 items-center gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400">
                     <Phone className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0 flex-1">
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                       Phone / WhatsApp
                     </p>
                     <a
                       href={personal.phoneHref}
-                      className="font-mono text-sm font-semibold text-slate-900 hover:text-sky-600 dark:text-white dark:hover:text-sky-400"
+                      className="block font-mono text-xs font-semibold text-slate-900 hover:text-sky-600 sm:text-sm dark:text-white dark:hover:text-sky-400"
                     >
                       {personal.phoneFormatted}
                     </a>
@@ -271,7 +271,7 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
                 <button
                   type="button"
                   onClick={() => handleCopy(personal.phoneRaw, 'phone')}
-                  className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+                  className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
                 >
                   {copiedKey === 'phone' ? (
                     <>
@@ -287,21 +287,21 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
                 </button>
               </div>
 
-              <div className="mt-4 flex gap-2">
+              <div className="mt-4 flex flex-wrap gap-2">
                 <a
                   href={personal.phoneHref}
-                  className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition-colors hover:border-sky-500/40 hover:text-sky-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:text-sky-400"
+                  className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold whitespace-nowrap text-slate-700 transition-colors hover:border-sky-500/40 hover:text-sky-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:text-sky-400"
                 >
-                  <Phone className="h-3.5 w-3.5" />
+                  <Phone className="h-3.5 w-3.5 shrink-0" />
                   Call Directly
                 </a>
                 <a
                   href={personal.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-emerald-600/10 px-3 py-2 text-xs font-semibold text-emerald-700 transition-colors hover:bg-emerald-600 hover:text-white dark:text-emerald-300"
+                  className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-emerald-600/10 px-3 py-2 text-xs font-semibold whitespace-nowrap text-emerald-700 transition-colors hover:bg-emerald-600 hover:text-white dark:text-emerald-300"
                 >
-                  <MessageSquare className="h-3.5 w-3.5" />
+                  <MessageSquare className="h-3.5 w-3.5 shrink-0" />
                   WhatsApp Chat
                 </a>
               </div>
@@ -312,22 +312,22 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
               href={personal.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all hover:border-sky-500/50 dark:border-slate-800 dark:bg-slate-900/80"
+              className="flex items-center justify-between gap-2 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition-all hover:border-sky-500/50 sm:gap-3 sm:p-5 dark:border-slate-800 dark:bg-slate-900/80"
             >
-              <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400">
+              <div className="flex min-w-0 flex-1 items-center gap-3">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400">
                   <Linkedin className="h-5 w-5" />
                 </div>
-                <div>
+                <div className="min-w-0 flex-1">
                   <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                     LinkedIn
                   </p>
-                  <p className="font-mono text-sm font-semibold text-slate-900 dark:text-white">
+                  <p className="break-all font-mono text-xs font-semibold text-slate-900 sm:text-sm dark:text-white">
                     {personal.linkedinDisplay}
                   </p>
                 </div>
               </div>
-              <ExternalLink className="h-4 w-4 text-slate-400" />
+              <ExternalLink className="h-4 w-4 shrink-0 text-slate-400" />
             </a>
 
             {/* Download Resume PDF */}
@@ -335,10 +335,10 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
               <a
                 href={personal.resumePdfUrl}
                 download={personal.resumeFileName}
-                className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-emerald-600 px-5 py-4 text-sm font-semibold text-white shadow-lg shadow-emerald-600/20 transition-all hover:bg-emerald-500"
+                className="flex min-w-0 flex-1 items-center justify-center gap-2 rounded-2xl bg-emerald-600 px-4 py-3.5 text-xs font-semibold text-white shadow-lg shadow-emerald-600/20 transition-all hover:bg-emerald-500 sm:px-5 sm:py-4 sm:text-sm"
               >
-                <FileText className="h-4 w-4" />
-                Download Resume (PDF)
+                <FileText className="h-4 w-4 shrink-0" />
+                <span className="truncate">Download Resume (PDF)</span>
               </a>
               <a
                 href={personal.resumePdfUrl}
@@ -346,7 +346,7 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
                 rel="noopener noreferrer"
                 title="View Resume PDF in new tab"
                 aria-label="View Resume PDF in new tab"
-                className="flex items-center justify-center rounded-2xl border border-slate-200 bg-white px-4 py-4 text-slate-700 shadow-sm transition-colors hover:border-emerald-500/50 hover:text-emerald-600 dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:text-emerald-400"
+                className="flex shrink-0 items-center justify-center rounded-2xl border border-slate-200 bg-white px-4 py-3.5 text-slate-700 shadow-sm transition-colors hover:border-emerald-500/50 hover:text-emerald-600 sm:py-4 dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200 dark:hover:text-emerald-400"
               >
                 <ExternalLink className="h-4 w-4" />
               </a>
@@ -354,7 +354,7 @@ export function ContactSection({ onNotify }: ContactSectionProps) {
           </div>
 
           {/* Right: Interactive Contact Form */}
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 lg:col-span-7 dark:border-slate-800 dark:bg-slate-900/80">
+          <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8 lg:col-span-7 dark:border-slate-800 dark:bg-slate-900/80">
             <h3 className="text-xl font-bold text-slate-900 dark:text-white">
               Send a Direct Message
             </h3>
