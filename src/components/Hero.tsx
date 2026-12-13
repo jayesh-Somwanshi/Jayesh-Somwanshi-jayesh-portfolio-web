@@ -165,15 +165,15 @@ export function Hero({ onOpenRag, onNotify }: HeroProps) {
 
           {/* Right Executive Portrait Card */}
           <div className="min-w-0 lg:col-span-5">
-            <div className="relative mx-auto max-w-[270px] sm:max-w-xs lg:max-w-sm">
+            <div className="relative mx-auto max-w-[295px] sm:max-w-xs lg:max-w-sm">
               {/* Decorative Gradient Frame */}
               <div
                 aria-hidden="true"
                 className="absolute -inset-1 rounded-3xl bg-gradient-to-br from-emerald-500/40 via-sky-500/30 to-transparent blur-sm"
               />
 
-              <div className="relative overflow-hidden rounded-3xl border border-slate-200/80 bg-slate-900 shadow-2xl shadow-slate-900/25 dark:border-slate-700/80">
-                <div className="aspect-[4/5] w-full overflow-hidden bg-slate-800">
+              <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl shadow-slate-900/20 dark:border-slate-700/80 dark:bg-slate-900">
+                <div className="aspect-[4/4.6] w-full overflow-hidden bg-slate-800">
                   <img
                     src={profilePhoto}
                     alt="Jayesh Somwanshi — Software Developer"
@@ -181,29 +181,32 @@ export function Hero({ onOpenRag, onNotify }: HeroProps) {
                   />
                 </div>
 
-                {/* Subtle Bottom Overlay */}
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/95 via-slate-950/75 to-transparent p-5 pt-16 text-white">
-                  <div className="mb-3 flex flex-wrap gap-1.5">
-                    <span className="rounded-md border border-white/15 bg-white/10 px-2 py-0.5 font-mono text-[10px] font-medium text-slate-100 backdrop-blur-md">
-                      Java &amp; Spring Boot
-                    </span>
-                    <span className="rounded-md border border-sky-400/25 bg-sky-500/15 px-2 py-0.5 font-mono text-[10px] font-medium text-sky-200 backdrop-blur-md">
-                      RAG &amp; LLMs
-                    </span>
-                    <span className="rounded-md border border-emerald-400/25 bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] font-medium text-emerald-200 backdrop-blur-md">
-                      AWS Cloud
-                    </span>
-                  </div>
+                {/* Clean Caption Panel Below Photo (Zero Overlap) */}
+                <div className="border-t border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-950">
                   <div className="flex items-center justify-between gap-2">
-                    <div>
-                      <p className="text-base font-bold tracking-tight">{personal.name}</p>
-                      <p className="font-mono text-xs text-emerald-300">
+                    <div className="min-w-0">
+                      <p className="truncate text-sm font-bold tracking-tight text-slate-900 sm:text-base dark:text-white">
+                        {personal.name}
+                      </p>
+                      <p className="truncate font-mono text-[11px] font-medium text-emerald-600 sm:text-xs dark:text-emerald-400">
                         Jr. Java Developer @ Infusion Analysts
                       </p>
                     </div>
-                    <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-emerald-400/40 bg-emerald-500/20 px-2.5 py-1 font-mono text-[11px] font-semibold text-emerald-300 backdrop-blur-sm">
+                    <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-1 font-mono text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
                       <ShieldCheck className="h-3.5 w-3.5" />
                       3.3+ Yrs
+                    </span>
+                  </div>
+
+                  <div className="mt-3 flex flex-wrap gap-1.5">
+                    <span className="rounded-md border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] font-medium text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200">
+                      Java &amp; Spring Boot
+                    </span>
+                    <span className="rounded-md border border-sky-500/25 bg-sky-500/10 px-2 py-0.5 font-mono text-[10px] font-medium text-sky-700 dark:text-sky-300">
+                      RAG &amp; LLMs
+                    </span>
+                    <span className="rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2 py-0.5 font-mono text-[10px] font-medium text-emerald-700 dark:text-emerald-300">
+                      AWS Cloud
                     </span>
                   </div>
                 </div>
